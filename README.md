@@ -1,15 +1,18 @@
-# Elevate Labs - Task 5: Host a Static Website with GitHub Pages
+# Elevate Labs DevOps Internship - Static Website with GitHub Pages
 
-A simple static website built with HTML and CSS and deployed for free using **GitHub Pages**.
+A simple static website built with HTML and custom CSS and hosted on **GitHub Pages** (`https://aditya-patil0801.github.io/elevatelabs-task5/`).
 
-## Files
-- `index.html` — Main HTML landing page
-- `style.css` — Custom styling for layout and typography
-- `.gitignore` — Ignores logs, environment files, swap files, and build/state artifacts
-- `README.md` — Project overview and deployment notes
+## Live Demo & Repository
+- **Live Website:** https://aditya-patil0801.github.io/elevatelabs-task5/
+- **GitHub Repository:** https://github.com/Aditya-Patil0801/elevatelabs-task5
 
-## Deployment Steps
-1. Created `index.html` and `style.css` and pushed them to the `main` branch.
+## Project Structure
+- `index.html` — Main HTML page served by GitHub Pages
+- `style.css` — Custom CSS styling for layout, card design, and typography
+- `.gitignore` — Excludes logs, environment files, editor swap files, and build/state artifacts
+- `README.md` — Project overview, live URL, and deployment steps
+
+## How It Was Deployed
+1. Created `index.html`, `style.css`, `.gitignore`, and `README.md` locally and pushed them to `main`.
 2. Enabled GitHub Pages under **Settings → Pages** using the `main` branch and root (`/`) folder.
-3. Accessed the live site via the generated `https://<username>.github.io/<repo-name>/` URL.
-
+3. Verified the live site at `https://aditya-patil0801.github.io/elevatelabs-task5/`.
