@@ -1,4 +1,4 @@
-# Elevate Labs DevOps Internship - Static Website with GitHub Pages
+# Elevate Labs Task5 - Static Website with GitHub Pages
 
 A simple static website built with HTML and custom CSS and hosted on **GitHub Pages** (`https://aditya-patil0801.github.io/elevatelabs-task5/`).
 
